@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#345cf3">
+  <meta name="description" content="CT003 Studio — học năng lực số qua bài học có ví dụ, xưởng thực hành, trắc nghiệm có giải thích và thi thử.">
+  <title>CT003 Studio · Năng lực số ứng dụng</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='14' fill='%23345cf3'/%3E%3Cpath d='m15 16 9 8-9 8M27 32h8' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="content.js" defer></script>
+  <script src="labs.js?v=3" defer></script>
+  <script src="config.js?v=3" defer></script>
+  <script src="vendor/supabase.js?v=3" defer></script>
+  <script src="cloud.js?v=3" defer></script>
+  <script src="app.js?v=3" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Đến nội dung</a>
+  <aside class="sidebar">
+    <a class="brand" href="#home" aria-label="CT003 Studio trang chủ"><span class="brandmark" aria-hidden="true">&gt;_</span><span>CT003<span class="brand-accent"> Studio</span><small>HỌC ĐỂ LÀM ĐƯỢC.</small></span></a>
+    <div class="course-label">KHÔNG GIAN CỦA BẠN <span>01</span></div>
+    <nav aria-label="Điều hướng chính" id="navigation">
+      <button data-view="home"><span class="navicon" aria-hidden="true">◫</span>Tổng quan</button>
+      <button data-view="theory"><span class="navicon" aria-hidden="true">▤</span>Thư viện kiến thức</button>
+      <button data-view="lab"><span class="navicon" aria-hidden="true">◇</span>Xưởng thực hành</button>
+      <button data-view="practice"><span class="navicon" aria-hidden="true">✎</span>Luyện trắc nghiệm</button>
+      <button data-view="exam"><span class="navicon" aria-hidden="true">◷</span>Phòng thi thử</button>
+      <button data-view="progress"><span class="navicon" aria-hidden="true">▥</span>Tiến độ của bạn</button>
+    </nav>
+    <div class="sidebar-bottom"><span class="sidebar-spark" aria-hidden="true">✳</span><div class="mini-title">MỘT KỸ NĂNG MỖI NGÀY</div><p>Hiểu rõ hơn.<br>Làm tốt hơn.</p><span class="sidebar-caption">Từng bước nhỏ tạo nên<br>năng lực lớn.</span></div>
+    <button class="theme-button" id="themeButton" aria-label="Đổi giao diện sáng hoặc tối">◐ <span>Đổi giao diện</span></button>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <div class="breadcrumb">STUDIO <span>/</span> <strong id="viewTitle">Tổng quan</strong></div>
+      <label class="search"><span aria-hidden="true">⌕</span><input id="globalSearch" type="search" placeholder="Tìm kiến thức, công thức…" aria-label="Tìm trong thư viện kiến thức"><span class="search-hint" aria-hidden="true">↵</span></label>
+      <div class="account-cluster"><span id="cloudStatus" class="cloud-status" role="status">Học trên thiết bị</span><button id="accountButton" class="account-button" data-action="account">Tài khoản <span aria-hidden="true">↗</span></button></div>
+    </header>
+    <main id="main" tabindex="-1"><noscript>Hãy bật JavaScript để sử dụng bài học và trắc nghiệm tương tác.</noscript></main>
+    <footer><a href="#home" class="footer-brand">CT003 Studio<span>✳</span></a><span>Học chủ động. Dùng công nghệ có trách nhiệm.</span><span>Tài liệu tự biên soạn · 2026</span></footer>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="confirmDialog"><h2 id="dialogTitle">Xác nhận</h2><p id="dialogBody"></p><div class="actions"><button class="button secondary" id="dialogCancel">Quay lại</button><button class="button" id="dialogAccept">Xác nhận</button></div></dialog>
+</body>
+</html>
